@@ -79,6 +79,6 @@ $RECYCLE.BIN/
 
 ### 자체 세팅 ###
 # *.yaml 전체
-*.yaml
+# *.yaml
 # secrets.yaml 제외
-!secrets.yaml
+# !secrets.yaml
